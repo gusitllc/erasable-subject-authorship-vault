@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Erasable-Subject Proof-of-Authorship Vault"
+abstract: >-
+  This defensive publication discloses an erasable-subject proof-of-authorship vault: a mechanism that layers four cooperating techniques on top of an already-disclosed transaction-coupled single-writer append-only ledger, and claims strictly above that baseline. First, a per-disclosure prev_hash chain makes the ordered sequence of authorship events (sealed, amended, exported) tamper-evident as a whole, not merely row-by-row. Second, a destroyable per-subject key crypto-shreds a creator's identity on request while the de-identified priority chain and its timestamps remain fully verifiable — right-to-erasure over an evidence chain with retained provable priority. Third, a config-driven timestamp-anchor adapter emits honesty-graded receipts that record anchored:false truthfully when no external anchor was obtained, with the grade itself hash-committed so it cannot be silently upgraded. Fourth, a portable proof package plus a standalone offline verifier recompute the chain, content hashes, and receipt integrity using SHA-256 only, without trusting the issuing server. Dated public prior art; dual-licensed AGPL-3.0-or-later plus commercial. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - proof of authorship
+  - right to erasure
+  - tamper-evident hash chain
+  - crypto-shredding
+  - trusted timestamping
+  - zero-trust offline verification
+  - evidentiary honesty
+  - defensive publication
+repository-code: "https://github.com/gusitllc/erasable-subject-authorship-vault"

@@ -1,0 +1,14 @@
+{
+  "name": "erasable-subject-authorship-vault",
+  "description": "Hash-chained single-writer authorship ledger with honesty-graded timestamp receipts and a zero-trust, offline, portable verification package",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "proof-of-authorship",
+    "tamper-evident-ledger",
+    "crypto-shredding",
+    "trusted-timestamping"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

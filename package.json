@@ -1,0 +1,27 @@
+{
+  "name": "erasable-subject-authorship-vault",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: Hash-chained single-writer authorship ledger with honesty-graded timestamp receipts and a zero-trust, offline, portable verification package",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/erasable-subject-authorship-vault",
+  "keywords": [
+    "proof of authorship",
+    "right to erasure",
+    "tamper-evident hash chain",
+    "crypto-shredding",
+    "trusted timestamping",
+    "zero-trust offline verification",
+    "evidentiary honesty",
+    "defensive publication"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
